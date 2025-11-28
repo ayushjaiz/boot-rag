@@ -6,6 +6,8 @@ from command.idf_command import idf_command
 from command.tfidf_command import tfidf_command
 
 
+import utils.transport
+import utils.session
 def main() -> None:
     parser = argparse.ArgumentParser(description="Keyword Search CLI")
     subparsers = parser.add_subparsers(dest="command", help="Available commands")
